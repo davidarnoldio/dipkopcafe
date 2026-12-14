@@ -40,10 +40,6 @@ export function HeroSection() {
               <span className="text-[11px] font-medium uppercase tracking-[0.26em] text-[#5B684A]">
                 Indonesian Coffee &amp; Ceremonial Matcha
               </span>
-              <span className="inline-flex items-center gap-1.5 border border-[#1E3B2F]/20 bg-[#E9E1D2]/55 px-2.5 py-1 text-[10px] font-medium uppercase tracking-[0.18em] text-[#1E3B2F]">
-                <MapPin className="h-3 w-3 text-[#8C5D3B]" />
-                <span>Beji, Depok</span>
-              </span>
             </motion.div>
 
             <motion.h1
