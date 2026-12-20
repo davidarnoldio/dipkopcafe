@@ -17,83 +17,84 @@ interface DayInfo {
   note: string;
 }
 
+// Verified DIPKOP Coffee & Matcha hours & Depok WFC rhythm (Sel–Min 10:00–00:00, Senin Tutup)
 const DAYS: DayInfo[] = [
   {
     day: "Monday",
     short: "Mon",
-    range: "09–22",
-    opens: "09:00",
-    closes: "22:00",
-    pct: 35,
-    crowd: "Calm",
-    bestFor: "Working",
-    note: "A quiet start to the week. Easy to find a table by the window.",
+    range: "Closed",
+    opens: "Closed",
+    closes: "—",
+    pct: 8,
+    crowd: "Closed",
+    bestFor: "Rest",
+    note: "We take Mondays to reset and prep fresh batches. See you Tuesday from 10:00 WIB.",
   },
   {
     day: "Tuesday",
     short: "Tue",
-    range: "09–22",
-    opens: "09:00",
-    closes: "22:00",
-    pct: 40,
+    range: "10–00",
+    opens: "10:00",
+    closes: "00:00",
+    pct: 45,
     crowd: "Calm",
-    bestFor: "Reading",
-    note: "Steady and calm. A good day for a book and a long matcha.",
+    bestFor: "WFC",
+    note: "Calm and focused — No. 1 Work From Cafe experience with power outlets and smooth ceremonial matcha.",
   },
   {
     day: "Wednesday",
     short: "Wed",
-    range: "09–22",
-    opens: "09:00",
-    closes: "22:00",
-    pct: 50,
+    range: "10–00",
+    opens: "10:00",
+    closes: "00:00",
+    pct: 55,
     crowd: "Steady",
-    bestFor: "Catching up",
-    note: "Midweek catch-ups start to fill the room in the afternoon.",
+    bestFor: "WFC",
+    note: "Steady midweek rhythm. Bring your laptop in the morning, stay for a slow afternoon pour.",
   },
   {
     day: "Thursday",
     short: "Thu",
-    range: "09–22",
-    opens: "09:00",
-    closes: "22:00",
-    pct: 55,
+    range: "10–00",
+    opens: "10:00",
+    closes: "00:00",
+    pct: 60,
     crowd: "Steady",
-    bestFor: "Friends",
-    note: "The room warms up after work. Order something cold and stay.",
+    bestFor: "Catch-ups",
+    note: "The room warms up after work. Pair a Kopi Susu Gula Aren with Salt Bread or Salted Egg Chicken Rice.",
   },
   {
     day: "Friday",
     short: "Fri",
-    range: "09–23",
-    opens: "09:00",
-    closes: "23:00",
-    pct: 75,
+    range: "10–00",
+    opens: "10:00",
+    closes: "00:00",
+    pct: 80,
     crowd: "Lively",
     bestFor: "Friends",
-    note: "A lively evening. Come a little early for the best table.",
+    note: "Lively evening atmosphere until midnight (last order 23:00). Reserve via WhatsApp for the best table.",
   },
   {
     day: "Saturday",
     short: "Sat",
-    range: "08–23",
-    opens: "08:00",
-    closes: "23:00",
-    pct: 90,
+    range: "10–00",
+    opens: "10:00",
+    closes: "00:00",
+    pct: 92,
     crowd: "Busy",
     bestFor: "Groups",
-    note: "The busiest day. Plan some extra time and share a table.",
+    note: "Our busiest day in Beji, Depok. Reserve ahead via WhatsApp so your table is ready.",
   },
   {
     day: "Sunday",
     short: "Sun",
-    range: "08–22",
-    opens: "08:00",
-    closes: "22:00",
-    pct: 80,
+    range: "10–00",
+    opens: "10:00",
+    closes: "00:00",
+    pct: 82,
     crowd: "Lively",
-    bestFor: "Brunch",
-    note: "Slow mornings, long afternoons and a room full of friends.",
+    bestFor: "Slowing",
+    note: "Unhurried Sundays with ceremonial matcha, warm pastry, and open doors until midnight.",
   },
 ];
 
@@ -1158,62 +1159,65 @@ export function DipkopBotanicalLanding() {
               </div>
 
               <ul className="track" aria-label="Signature drinks">
-                {/* SAMPLE: replace with the real menu */}
                 <li className="card">
-                  <span className="k">Coffee</span>
+                  <span className="k">Coffee · #1 Best Seller</span>
                   <img
                     alt=""
-                    data-src="assets/dipkop/cup-1.webp"
+                    src="/assets/dipkop/cup-1.webp"
+                    loading="lazy"
+                    decoding="async"
                     width={320}
                     height={320}
                   />
-                  <h3>Kopi Susu</h3>
-                  <p>Espresso and fresh milk, poured over ice.</p>
-                  <span className="price">Rp —</span>
+                  <h3>Kopi Susu Gula Aren</h3>
+                  <p>Espresso, fresh milk, and palm sugar poured over ice.</p>
+                  <span className="price">Rp 25.000</span>
                 </li>
-                {/* SAMPLE: replace with the real menu */}
                 <li className="card">
-                  <span className="k">Matcha</span>
+                  <span className="k">Ceremonial Matcha</span>
                   <img
                     alt=""
-                    data-src="assets/dipkop/cup-2.webp"
+                    src="/assets/dipkop/cup-2.webp"
+                    loading="lazy"
+                    decoding="async"
                     width={320}
                     height={320}
                   />
-                  <h3>Matcha Latte</h3>
+                  <h3>Signature Matcha Latte</h3>
                   <p>
-                    Matcha whisked smooth and softened with milk, hot or iced.
+                    Ceremonial Uji matcha whisked smooth and softened with milk.
                   </p>
-                  <span className="price">Rp —</span>
+                  <span className="price">Rp 32.000</span>
                 </li>
-                {/* SAMPLE: replace with the real menu */}
                 <li className="card">
                   <span className="k">Signature</span>
                   <img
                     alt=""
-                    data-src="assets/dipkop/cup-3.webp"
+                    src="/assets/dipkop/cup-3.webp"
+                    loading="lazy"
+                    decoding="async"
                     width={320}
                     height={320}
                   />
-                  <h3>Matcha Espresso</h3>
+                  <h3>Strawberry Matcha</h3>
                   <p>
-                    Matcha and espresso layered over milk, for when you cannot
-                    choose.
+                    Layered ceremonial matcha, creamy milk, and sweet strawberry.
                   </p>
-                  <span className="price">Rp —</span>
+                  <span className="price">Rp 35.000</span>
                 </li>
-                {/* SAMPLE: replace with the real menu */}
                 <li className="card">
-                  <span className="k">Signature</span>
+                  <span className="k">Favorit Gen-Z</span>
                   <img
                     alt=""
-                    data-src="assets/dipkop/cup-4.webp"
+                    src="/assets/dipkop/cup-4.webp"
+                    loading="lazy"
+                    decoding="async"
                     width={320}
                     height={320}
                   />
-                  <h3>House Special</h3>
-                  <p>A DIPKOP recipe, made for slow afternoons.</p>
-                  <span className="price">Rp —</span>
+                  <h3>Pistachio Mont Blanc</h3>
+                  <p>A DIPKOP house creation made for slow Depok afternoons.</p>
+                  <span className="price">Rp 35.000</span>
                 </li>
               </ul>
             </section>
@@ -1292,10 +1296,10 @@ export function DipkopBotanicalLanding() {
                   <small>Served</small>Hot or iced
                 </span>
                 <span>
-                  <small>From</small>Rp —
+                  <small>From</small>Rp 18.000
                 </span>
                 <span>
-                  <small>Best for</small>Mornings
+                  <small>Best for</small>Mornings &amp; WFC
                 </span>
               </div>
               <div className="jcard-foot">
@@ -1342,7 +1346,7 @@ export function DipkopBotanicalLanding() {
                   <small>Served</small>Hot or iced
                 </span>
                 <span>
-                  <small>From</small>Rp —
+                  <small>From</small>Rp 29.000
                 </span>
                 <span>
                   <small>Best for</small>Afternoons
@@ -1392,7 +1396,7 @@ export function DipkopBotanicalLanding() {
                   <small>Served</small>Hot or iced
                 </span>
                 <span>
-                  <small>From</small>Rp —
+                  <small>From</small>Rp 25.000
                 </span>
                 <span>
                   <small>Best for</small>Evenings
@@ -1845,30 +1849,38 @@ export function DipkopBotanicalLanding() {
 
           <div className="wrap vs-loc" id="vs-find">
             <div className="vs-map">
-              {/* SAMPLE: replace the q= value with the verified address or place name */}
               <iframe
-                title="Map showing DIPKOP Coffee & Matcha"
+                title="Map showing DIPKOP Coffee & Matcha, Jl. Kembang Beji No. 56, Depok"
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                src="https://www.google.com/maps?q=DIPKOP+Coffee+%26+Matcha&output=embed"
+                src="https://www.google.com/maps?q=Jl.+Kembang+Beji+No.+56,+Depok&output=embed"
               />
             </div>
 
             <div className="vs-addr">
               <h3>Find us</h3>
-              {/* SAMPLE: replace with the verified address */}
               <address>
-                Jl. [Street name and number]
+                Jl. Kembang Beji No. 56
                 <br />
-                [District], [City], [Postal code]
+                Beji, Kota Depok, Jawa Barat
                 <br />
-                Indonesia
+                Indonesia · Sel–Min, 10:00–00:00 WIB
               </address>
-              {/* SAMPLE: replace with the verified Instagram profile and map destination */}
               <div className="vs-actions">
                 <a
                   className="pill ink"
-                  href="https://www.google.com/maps/dir/?api=1&destination=DIPKOP+Coffee+%26+Matcha"
+                  href="https://api.whatsapp.com/send/?phone=6281510888556&text&type=phone_number&app_absent=0"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Reservasi Sekarang
+                  <svg className="ico" aria-hidden="true">
+                    <use href="#i-arrow-ne" />
+                  </svg>
+                </a>
+                <a
+                  className="more"
+                  href="https://www.google.com/maps/dir/?api=1&destination=Jl.+Kembang+Beji+No.+56,+Depok"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
@@ -1879,11 +1891,22 @@ export function DipkopBotanicalLanding() {
                 </a>
                 <a
                   className="more"
-                  href="https://www.instagram.com/"
+                  href="https://www.instagram.com/dipkop.id/"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  Instagram
+                  @dipkop.id
+                  <svg className="ico" aria-hidden="true">
+                    <use href="#i-arrow-ne" />
+                  </svg>
+                </a>
+                <a
+                  className="more"
+                  href="https://linktr.ee/dipkop.id"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Linktree
                   <svg className="ico" aria-hidden="true">
                     <use href="#i-arrow-ne" />
                   </svg>
@@ -1978,7 +2001,16 @@ export function DipkopBotanicalLanding() {
             <ul>
               <li>
                 <a
-                  href="https://www.google.com/maps/dir/?api=1&destination=DIPKOP+Coffee+%26+Matcha"
+                  href="https://api.whatsapp.com/send/?phone=6281510888556&text&type=phone_number&app_absent=0"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Reservasi WhatsApp
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://www.google.com/maps/dir/?api=1&destination=Jl.+Kembang+Beji+No.+56,+Depok"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
@@ -1986,25 +2018,25 @@ export function DipkopBotanicalLanding() {
                 </a>
               </li>
               <li>
-                <a href="#visit">Opening hours</a>
+                <a href="#visit">Sel–Min, 10:00–00:00</a>
               </li>
               <li>
                 <a
-                  href="https://www.instagram.com/"
+                  href="https://www.instagram.com/dipkop.id/"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  Instagram
+                  @dipkop.id
                 </a>
               </li>
             </ul>
           </div>
 
           <div className="ft-cta">
-            <p>Find your moment at DIPKOP.</p>
+            <p>No. 1 Work From Cafe Experience di Indonesia.</p>
             <a
               className="pill"
-              href="https://www.google.com/maps/dir/?api=1&destination=DIPKOP+Coffee+%26+Matcha"
+              href="https://www.google.com/maps/dir/?api=1&destination=Jl.+Kembang+Beji+No.+56,+Depok"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -2017,17 +2049,24 @@ export function DipkopBotanicalLanding() {
         </div>
 
         <div className="ft-bottom">
-          <span>© 2026 DIPKOP Coffee &amp; Matcha</span>
+          <span>© 2026 DIPKOP Coffee &amp; Matcha · Beji, Depok</span>
           <nav aria-label="Social and map">
             <a
-              href="https://www.instagram.com/"
+              href="https://www.instagram.com/dipkop.id/"
               target="_blank"
               rel="noopener noreferrer"
             >
               Instagram
             </a>
             <a
-              href="https://www.google.com/maps/dir/?api=1&destination=DIPKOP+Coffee+%26+Matcha"
+              href="https://linktr.ee/dipkop.id"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Linktree
+            </a>
+            <a
+              href="https://www.google.com/maps/dir/?api=1&destination=Jl.+Kembang+Beji+No.+56,+Depok"
               target="_blank"
               rel="noopener noreferrer"
             >
